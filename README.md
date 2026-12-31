@@ -33,3 +33,7 @@ Documented the business problem, analyzed sales by category, and developed a dat
 - Power BI, Power Query, and DAX
 - Excel, Git, and GitHub
 - Data cleaning, exploratory analysis, and data storytelling
+  
+## Final Presentation
+
+[View the final internship presentation](Final_Internship_Presentation.pptx)
